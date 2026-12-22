@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · krishna-zalavadiya</sub></p>
 <h1>krishna</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>full-stack engineer</h2>
 <p>MERN stack developer with experience in FastAPI &amp; PostgreSQL. Skilled in building AI-powered apps using LLMs, RAG pipelines, LangChain, LangGraph &amp; n8n.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
